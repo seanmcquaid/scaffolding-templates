@@ -21,6 +21,11 @@ export default [
   eslintPluginPrettierRecommended,
   {
     languageOptions: {
+      parserOptions: {
+        projectService: {
+          EXPERIMENTAL_backend: 'tsgo',
+        },
+      },
       globals: {
         ...globals.browser,
         ...globals.node,
